@@ -41,6 +41,14 @@ The contracts are deployed and verified on the Stellar test network.
 | `circle` | [`CA6NVGUC5LOZPOR3B266YXCA2TKXF4SH3362S4HRS5RQU53IDIM5F7FU`](https://stellar.expert/explorer/testnet/contract/CA6NVGUC5LOZPOR3B266YXCA2TKXF4SH3362S4HRS5RQU53IDIM5F7FU) |
 | `reputation` | [`CD465NGKMGF2E6RGGL5DDMG3RZZFDINUR755FH3XRUZLMSQHTEBJWFD6`](https://stellar.expert/explorer/testnet/contract/CD465NGKMGF2E6RGGL5DDMG3RZZFDINUR755FH3XRUZLMSQHTEBJWFD6) |
 
+A full three-member circle has been run on these contracts from creation to `Completed` (15 transactions). You can reproduce it with one command, `npm run demo`, or use the live app.
+
+## Try it
+
+* **Live app:** <https://openajo-app.vercel.app> (testnet; Freighter set to Testnet to make changes)
+* **One-command demo and a recorded run:** [Try it on testnet](try-it.md)
+* **Code:** [openajo-app](https://github.com/OGRoute/openajo-app) (SDK, indexer, web) and [openajo-contract](https://github.com/OGRoute/openajo-contract)
+
 ## Where to go next
 
 * New to the protocol? Read [Circle lifecycle](protocol/lifecycle.md).

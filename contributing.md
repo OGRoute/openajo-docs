@@ -24,7 +24,7 @@ Comment on an issue to claim it before starting. Labels tell you what you are ge
 
 ```bash
 npm run typecheck
-npm test --workspace packages/sdk
+npm test
 npm run build --workspace apps/web
 ```
 

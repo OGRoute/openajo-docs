@@ -7,7 +7,7 @@ A cycle is ready to settle when **either**:
 * every active member has contributed, **or**
 * the cycle deadline has passed.
 
-Then anyone clicks **Settle cycle**. There is no admin — the button is available to any member, and the OpenAjo indexer also runs an automatic settler, so cycles advance even if nobody presses anything.
+Then anyone clicks **Settle cycle**. There is no admin, and the button is available to any member. An OpenAjo indexer can also run an automatic settler (when it is configured with a `CRANK_SECRET`) so that cycles advance even if nobody presses anything. The live app at <https://openajo-app.vercel.app> does not run one, so a member settles each due cycle there.
 
 Settlement does three things in one transaction:
 
@@ -37,7 +37,9 @@ On completion, in the same transaction:
 
 ## Reading the timeline
 
-Each circle page shows a full history built from on-chain events:
+When the app is connected to an indexer, each circle page shows a full history built from on-chain events. The live app runs without an indexer, so its circle pages show current state only; every event is still visible on a block explorer.
+
+The timeline entries are:
 
 | Entry | Meaning |
 | --- | --- |

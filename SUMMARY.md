@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Introduction](README.md)
+* [Try it on testnet](try-it.md)
 * [Glossary](glossary.md)
 
 ## 🔄 Protocol
