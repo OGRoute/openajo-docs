@@ -22,7 +22,7 @@ Two rules shape this design:
 
 **Writes never touch a server.** The browser builds the transaction, Freighter signs it, and it goes straight to Soroban RPC. No OpenAjo server holds a user key or can move user funds. The only server-side key is the optional crank account, which pays fees to call the permissionless `settle_cycle` and can do nothing else.
 
-**Reads come from whichever source is right for the job.** Live state that must be correct at the moment of action — a circle's status, your `MemberState`, the cycle deadline — is read directly from the contract by simulation. Lists, history, and aggregate stats come from the indexer, because scanning every circle over RPC on every page load would be slow and pointless.
+**Reads come from whichever source is right for the job.** Live state that must be correct at the moment of action — a circle's status, your `MemberState`, the cycle deadline — is read directly from the contract by simulation. Lists, history, and aggregate stats come from the indexer, because scanning every circle over RPC on every page load would be slow. If the indexer is unreachable, the web app falls back to reading the newest circles and the circle counts straight from the contract. The live deployment runs this way, without an indexer.
 
 ## The indexer's folding strategy
 

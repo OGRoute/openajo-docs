@@ -23,7 +23,7 @@ One XLM is divided into 10,000,000 stroops, the smallest unit of XLM. Transactio
 
 ## 4. Connect
 
-Open the OpenAjo web app and click **Connect wallet**. Freighter asks for permission the first time; approve it. Your address appears in the top bar. You are ready to [start](start-a-circle.md) or [join](join-and-contribute.md) a circle.
+Open the [OpenAjo web app](https://openajo-app.vercel.app) and click **Connect wallet**. Freighter asks for permission the first time; approve it. Your address appears in the top bar. You are ready to [start](start-a-circle.md) or [join](join-and-contribute.md) a circle.
 
 ## What you are signing
 
